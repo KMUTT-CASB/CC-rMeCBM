@@ -1,0 +1,2 @@
+"update_scheme","attractor_id","attractor_type","attractor_states","basin_size_reachable","total_states","basin_percent_reachable"
+"asynchronous_exhaustive",1,"complex_SCC",16360,16384,16384,100
