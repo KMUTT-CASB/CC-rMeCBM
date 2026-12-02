@@ -1,67 +1,26 @@
-# MeCC Boolean Model
+# Cassava Cell Cycle Regulatory Models
 
-## Overview
+This repository contains computational models and analysis scripts developed to investigate cell-cycle regulation and its integration with metabolism during cassava storage root development.
 
-This repository contains R scripts for the construction, analysis, and validation of the 14-node cassava Meristematic Cell Cycle (MeCC) Boolean regulatory network.
+## Repository Structure
 
-The model was developed as part of the study:
+### 1. MeCC – Meristematic Cell Cycle Boolean Model
 
-**An integrative framework reveals that coordinating cell cycle with metabolism is required for the transition of cassava's fiber-rich to starchy root.**
+A Boolean regulatory network representing cell-cycle progression in cassava.
 
-## Repository Contents
+Includes:
+- Synchronous and asynchronous attractor analysis.
+- In silico mutant validation.
+- Network robustness analysis.
 
-| Script | Description |
-|---|---|
-| `1-MeCC_synchronous.R` | Synchronous Boolean analysis, attractor identification, basin calculation, and cell-cycle stage classification. |
-| `2-MeCC_asynchronous.R` | Asynchronous attractor identification and basin analysis. |
-| `3-MeCC_mutant_validation.R` | In silico loss-of-function (LoF) and gain-of-function (GoF) perturbation analysis. |
-| `4-MeCC_robustness_analysis.R` | Network robustness analysis using random Boolean networks and perturbations. |
+See the [MeCC folder](./MeCC/) for details and analysis scripts.
 
-## Requirements
+### 2. CC-rMeCBM – Cell Cycle Regulatory and Metabolic Model
 
-- R
-- `BoolNet`
-- `ggplot2`
-- `igraph`
+An integrated framework combining cell-cycle regulation with cassava metabolic modeling.
 
-Install the required packages:
-
-```r
-install.packages(c("BoolNet", "ggplot2", "igraph"))
-```
-
-## Usage
-
-Run the scripts in the following order:
-
-```bash
-Rscript 1-MeCC_synchronous.R
-Rscript 2-MeCC_asynchronous.R
-Rscript 3-MeCC_mutant_validation.R
-Rscript 4-MeCC_robustness_analysis.R
-```
-
-**Note:**
-- Script 1 generates the Boolean network file (`MeCC.bnet`) and transition table required by Script 2.
-- Script 3 uses the network and helper functions from Script 1.
-- Script 4 requires `MeCC.bnet`.
-- Update the project directory paths in the scripts before execution.
-
-## Outputs
-
-The scripts generate:
-
-- Boolean network and attractor state files.
-- Attractor basin summaries.
-- Cell-cycle attractor heatmaps.
-- Mutant validation results.
-- Network robustness summaries and histograms.
-
-Results are saved in separate output directories for each analysis.
+See the [CC-rMeCBM folder](./CC-rMeCBM/) for details and analysis scripts.
 
 ## Citation
 
-Please cite the associated research article when using this code:
-
-*Ruengsang et al., An integrative framework reveals that coordinating cell cycle with metabolism is required for the transition of cassava's fiber-rich to starchy root.*
-
+Please cite the associated research articles when using these models.
