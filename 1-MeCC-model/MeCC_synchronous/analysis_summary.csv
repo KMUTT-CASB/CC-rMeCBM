@@ -1,0 +1,5 @@
+"metric","value"
+"update_scheme","synchronous"
+"number_of_nodes","14"
+"total_state_space","16384"
+"number_of_attractors","1"
