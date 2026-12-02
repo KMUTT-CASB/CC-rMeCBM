@@ -1,4 +1,4 @@
-# Cassava Cell Cycle-Metabolic model
+# Cassava Cell Cycle-Metabolic model (CC-rMeCBM)
 
 This repository contains computational models and analysis scripts developed to investigate cell-cycle regulation and its integration with metabolism during cassava storage root development.
 
@@ -13,13 +13,13 @@ Includes:
 - In silico mutant validation.
 - Network robustness analysis.
 
-See the [MeCC folder](./MeCC/) for details and analysis scripts.
+See the [MeCC folder](./1-MeCC-model/) for details and analysis scripts.
 
 ### 2. CC-rMeCBM – Cell Cycle Regulatory and Metabolic Model
 
 An integrated framework combining cell-cycle regulation with cassava metabolic modeling.
 
-See the [CC-rMeCBM folder](./CC-rMeCBM/) for details and analysis scripts.
+See the [CC-rMeCBM folder](./2-CC-rMeCBM-model/) for details and analysis scripts.
 
 ## Citation
 
