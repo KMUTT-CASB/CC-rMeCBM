@@ -1,4 +1,4 @@
-# Cassava Cell Cycle Regulatory Models
+# Cassava Cell Cycle-Metabolic model
 
 This repository contains computational models and analysis scripts developed to investigate cell-cycle regulation and its integration with metabolism during cassava storage root development.
 
