@@ -6,18 +6,26 @@ This repository contains computational models and analysis scripts developed to 
 
 ### 1. MeCC – Cassava Cell Cycle Boolean Model
 
-A Boolean regulatory network representing cell-cycle progression in cassava.
+A Boolean regulatory network of cell cycle progression in cassava.
 
 Includes:
-- Synchronous and asynchronous attractor analysis.
-- In silico mutant validation.
-- Network robustness analysis.
+- Synchronous attractor analysis
+- Network robustness analysis
+- In silico mutant validation
+- Edge-sensitivity analysis
 
 See the [MeCC folder](./1-MeCC_Model_Results/) and 1-MeCC_Model_Scripts for details and analysis scripts.
 
 ### 2. CC-rMeCBM – Integrated Cell Cycle and Metabolic Model in Cassava
 
 An integrated framework combining cell cycle regulation with cassava metabolic modeling.
+
+Includes:
+- Synchronous attractor analysis
+- Network robustness analysis
+- In silico mutant validation
+- Enzyme knockout perturbation
+- Edge-sensitivity analysis
 
 See the [CC-rMeCBM folder](./2-CC-rMeCBM_Model_Results/) and 2-CC-rMeCBM_Model_Scripts for details and analysis scripts.
 
