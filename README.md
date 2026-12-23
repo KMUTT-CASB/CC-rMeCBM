@@ -13,13 +13,13 @@ Includes:
 - In silico mutant validation.
 - Network robustness analysis.
 
-See the [MeCC folder](./1-MeCC_Model_Scripts/) for details and analysis scripts.
+See the [MeCC folder](./1-MeCC_Model_Results/) and 1-MeCC_Model_Scripts for details and analysis scripts.
 
 ### 2. CC-rMeCBM – Integrated Cell Cycle and Metabolic Model in Cassava
 
 An integrated framework combining cell cycle regulation with cassava metabolic modeling.
 
-See the [CC-rMeCBM folder](./2-CC-rMeCBM_Model_Scripts/) for details and analysis scripts.
+See the [CC-rMeCBM folder](./2-CC-rMeCBM_Model_Results/) and 2-CC-rMeCBM_Model_Scripts for details and analysis scripts.
 
 ## Citation
 
