@@ -1,7 +1,0 @@
-BoolNet version: 2.1.9
-Number of nodes: 20
-Number of fixed nodes: 1
-Number of free nodes: 19
-State space searched: 524288
-Number of attractors: 1
-Search method: exhaustive synchronous
