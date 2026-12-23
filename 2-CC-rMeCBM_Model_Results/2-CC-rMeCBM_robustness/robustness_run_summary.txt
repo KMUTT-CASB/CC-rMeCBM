@@ -1,0 +1,9 @@
+Input network: /home/casb/MS-CC-rMeCBM/SupplementaryFiles/2-CC-rMeCBM/1-CC-rMeCBM_synchronous_results/1-CC-rMeCBM_synchronous_network.bn
+Nodes: 20
+Free nodes: 19
+Total configurations: 524288
+Baseline attractors: 1
+Truth-table bit flips attempted: 281
+Changed attractor cases: 96
+Update semantics: synchronous
+Method: exhaustive attractor search after flipping one truth-table output bit
