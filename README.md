@@ -24,3 +24,7 @@ See the [CC-rMeCBM folder](./2-CC-rMeCBM-model/) for details and analysis script
 ## Citation
 
 Please cite the associated research articles when using these models.
+
+Ruengsang et al., "An integrative framework reveals that coordinating cell
+cycle with metabolism is required for the transition of cassava's fiber-rich
+to starchy root."
